@@ -6,7 +6,7 @@ Lettore gratuito e portatile di file `.p7m` per Windows, sviluppato nell'ambito 
 
 ## Disponibilità
 
-Il software è in fase di collaudo. Non è ancora disponibile una release pubblica. Quando sarà autorizzata, sarà possibile scaricarla dalla sezione [Releases](../../releases) di questo repository.
+La versione 0.4.0 beta è in fase di collaudo finale. Non è ancora disponibile una release pubblica. Quando sarà autorizzata, sarà possibile scaricarla dalla sezione [Releases](../../releases) di questo repository.
 
 ## Cosa permette di fare
 
@@ -20,7 +20,7 @@ Il software è in fase di collaudo. Non è ancora disponibile una release pubbli
 
 Applicazione portatile per Windows con .NET Framework compatibile. Il collaudo iniziale è stato eseguito su Windows 10; la compatibilità con altri ambienti è ancora da verificare. Per il salvataggio protetto è richiesto un disco locale fisso NTFS.
 
-Una volta disponibile una release pubblica: scaricare il relativo ZIP, confrontare l'impronta SHA-256 con quella pubblicata, eseguire una scansione antivirus aggiornata, estrarre il pacchetto e avviare il programma. Non disabilitare SmartScreen o altre protezioni di Windows.
+Una volta disponibile una release pubblica: scaricare il relativo ZIP, confrontare l'impronta SHA-256 con quella pubblicata, eseguire una scansione antivirus aggiornata, estrarre il pacchetto e avviare il programma. **La versione 0.4.0 beta non è firmata con Authenticode.** Windows potrebbe mostrare avvisi relativi all'editore sconosciuto o bloccare l'avvio. Non aggirare i blocchi e non disabilitare SmartScreen o altre protezioni di Windows. L'impronta SHA-256 verifica la corrispondenza dei byte ma non sostituisce la firma del codice.
 
 ## Limiti importanti
 
@@ -34,7 +34,7 @@ L'elaborazione dei documenti avviene in locale. Il lettore non richiede un accou
 
 ## Distribuzione e segnalazioni
 
-Questo repository è destinato alla documentazione e alle future release del prodotto, non alla pubblicazione del codice sorgente. Le condizioni d'uso della release saranno definite prima della distribuzione pubblica. Il software gratuito non implica una licenza open source.
+Questo repository è destinato alla documentazione e alle future release del prodotto, non alla pubblicazione del codice sorgente. La versione beta è gratuita per uso personale e professionale, anche aziendale, secondo le condizioni di utilizzo allegate al pacchetto. Il software gratuito non implica una licenza open source.
 
 Per segnalare problemi, utilizzare la sezione Issues quando sarà disponibile, indicando versione del programma, versione di Windows e una descrizione riproducibile con dati dimostrativi.
 
